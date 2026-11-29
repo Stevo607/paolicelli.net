@@ -374,6 +374,63 @@
     }
     .contact-list li { margin: 0 0 0.4rem; }
 
+    .engage {
+      margin: 0 0 0.25rem;
+      padding: 0 0 0 1.2rem;
+    }
+    .engage li { margin: 0 0 0.4rem; }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem 0.75rem;
+      margin: 1.15rem 0 1rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--navy);
+      color: #f4f2ed;
+      text-decoration: none;
+      padding: 0.55rem 1.05rem;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      border: 1px solid var(--navy);
+      line-height: 1.3;
+    }
+    .btn:hover { background: var(--navy-soft); color: #fff; }
+    .btn.secondary {
+      background: transparent;
+      color: var(--navy);
+    }
+    .btn.secondary:hover { background: var(--navy); color: #fff; }
+
+    .writing-list {
+      list-style: none;
+      margin: 0 0 1.2rem;
+      padding: 0;
+      display: grid;
+      gap: 0.85rem;
+    }
+    .writing-list li {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--gold);
+      border-radius: 6px;
+      padding: 0.95rem 1.1rem;
+    }
+    .writing-list a {
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      font-size: 1.08rem;
+      color: var(--navy);
+      text-decoration: none;
+    }
+    .writing-list a:hover { color: var(--link); text-decoration: underline; }
+    .writing-list p {
+      margin: 0.35rem 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
     .archive { margin-bottom: 0; }
     .personal {
       margin: 1.2rem 0 0;
@@ -424,6 +481,7 @@
         align-items: center;
         gap: 2.4rem;
       }
+      .contact-grid { align-items: start; }
       .section { padding: 3.2rem 0; }
     }
 
@@ -473,7 +531,7 @@
           <a href="#work">What I do</a>
           <a href="#selected">Selected work</a>
           <a href="#contact">Work with me</a>
-          <a href="#archive">Archive</a>
+          <a href="#writing">Writing</a>
         </nav>
       </div>
       <div class="hero-photo">
@@ -489,20 +547,20 @@
   <section class="stats" aria-label="Career snapshot">
     <ul>
       <li>
-        <span class="num">130</span>
-        <span class="label">Co-packer facilities at B&amp;G Foods</span>
+        <span class="num">20</span>
+        <span class="label">Years in food safety and quality</span>
+      </li>
+      <li>
+        <span class="num">3</span>
+        <span class="label">Brands at pladis North America: Godiva, Flipz, and Turtles</span>
       </li>
       <li>
         <span class="num">12</span>
-        <span class="label">Company-owned SQF plants at B&amp;G</span>
+        <span class="label">Company-owned SQF plants at B&amp;G Foods</span>
       </li>
       <li>
-        <span class="num">22</span>
-        <span class="label">Plants supported at J.M. Smucker</span>
-      </li>
-      <li>
-        <span class="num">PCQI &amp; SQF</span>
-        <span class="label">Practitioner credentials</span>
+        <span class="num">130</span>
+        <span class="label">Co-packer facilities at B&amp;G Foods</span>
       </li>
     </ul>
   </section>
@@ -512,7 +570,7 @@
       <section class="section about-grid reveal" id="about" aria-labelledby="about-heading">
         <div>
           <h2 id="about-heading">About</h2>
-          <p class="lede">I am a senior food safety and quality executive with experience overseeing 12 manufacturing plants and 130 co-packer facilities. I lead quality and food safety for pladis North America, including the Flipz, Godiva, and Turtles brands.</p>
+          <p class="lede">I am Director of Quality &amp; Food Safety, North America at pladis Global, where I lead quality and food safety for the Godiva, Flipz, and Turtles brands. I have 20 years of experience in food safety and quality. Earlier, as Director of Quality Assurance at B&amp;G Foods, I oversaw 50 brands manufactured in 12 company-owned SQF-certified plants and 130 co-packer facilities, and I designed two allergen testing laboratories that avoided about $750,000 in annual costs.</p>
           <p class="creds">I am a Preventive Controls Qualified Individual (PCQI) and an SQF 2000 Systems Practitioner, and I hold a Bachelor of Science in Food Science from The Pennsylvania State University. I also have HACCP training, and I am a professional member of the Institute of Food Technologists, the International Society of Beverage Technologists, and the American Society for Quality.</p>
         </div>
         <figure>
@@ -625,9 +683,20 @@
       <section class="section contact-grid reveal" id="contact" aria-labelledby="contact-heading">
         <div>
           <h2 id="contact-heading">Work with me</h2>
-          <p>I take on advisory and consulting work in food safety and quality, and I welcome conversations about leadership roles.</p>
+          <p>Hire me for food safety and quality work, including:</p>
+          <ul class="engage">
+            <li>Mock GFSI and SQF audits</li>
+            <li>Co-packer and co-manufacturer program reviews</li>
+            <li>Allergen gap assessments</li>
+            <li>Supplier quality program build-outs</li>
+            <li>Fractional QA and food safety leadership</li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn" href="mailto:stephen@paolicelli.net">Email stephen@paolicelli.net</a>
+            <!-- Add a Calendly (or other scheduling) URL here when Stephen has a booking page. -->
+            <a class="btn secondary" href="mailto:stephen@paolicelli.net?subject=Consulting%20inquiry">Schedule a call</a>
+          </div>
           <ul class="contact-list">
-            <li>Email: <a href="mailto:stephen@paolicelli.net">stephen@paolicelli.net</a></li>
             <li>LinkedIn: <a href="https://www.linkedin.com/in/stephen-paolicelli">linkedin.com/in/stephen-paolicelli</a></li>
           </ul>
         </div>
@@ -638,10 +707,29 @@
     </div>
 
     <div class="panel">
-      <section class="section reveal" id="archive" aria-labelledby="archive-heading">
-        <h2 id="archive-heading">Earlier writing and resources</h2>
-        <p class="archive">An older quality site, Q-Squared, remains at <a href="https://quality.paolicelli.net">quality.paolicelli.net</a>. It is kept as an archive of earlier writing and resources.</p>
-        <p class="personal">Outside of work, I published <a href="https://apps.apple.com/us/app/license-plate-bingo-road-trip/id6816740266">License Plate Bingo: Road Trip</a>, a family road-trip game for iPhone and iPad.</p>
+      <section class="section reveal" id="writing" aria-labelledby="writing-heading">
+        <h2 id="writing-heading">Writing</h2>
+        <p>Earlier articles and plant quality notes from Q-Squared, a site I keep as an archive of that work:</p>
+        <ul class="writing-list">
+          <li>
+            <a href="http://quality.paolicelli.net/2006/03/whats-covered-in-q2-audit-part-i.html">What&rsquo;s Covered in a Q^2 Audit? Part I</a>
+            <p>The two types of Q-Squared audits and the nine corporate audit categories, from quality policy and HACCP to hygiene, logistics, and the laboratory.</p>
+          </li>
+          <li>
+            <a href="http://quality.paolicelli.net/2006/04/whats-covered-in-q2-audit-part-ii.html">What&rsquo;s Covered in a Q^2 Audit? Part II</a>
+            <p>The eight criteria used in internal plant and warehouse audits, including cleanliness, leak control, maintenance, and compliance with procedures.</p>
+          </li>
+          <li>
+            <a href="http://quality.paolicelli.net/2006/07/quarter-2-environmental-monitoring.html">Quarter 2 Environmental Monitoring Results</a>
+            <p>Quarterly environmental monitoring results for Salmonella, Enterobacteriaceae, yeast and mold, and E. coli, plus the corrective actions that followed.</p>
+          </li>
+          <li>
+            <a href="http://quality.paolicelli.net/2006/05/customer-audits-visits.html">Customer Audits / Visits</a>
+            <p>Notes from customer and recertification audits, including comments on hygiene zones, airlocks, and areas still needing work.</p>
+          </li>
+        </ul>
+        <p class="archive">Read the full archive at <a href="http://quality.paolicelli.net/2006/">quality.paolicelli.net</a>.</p>
+        <p class="personal">Outside of work, I published License Plate Bingo: Road Trip, a family road-trip game for <a href="https://apps.apple.com/us/app/license-plate-bingo-road-trip/id6816740266">iPhone and iPad</a> and <a href="https://play.google.com/store/apps/details?id=com.stevo607.licenseplatebingo5">Android</a>.</p>
       </section>
     </div>
   </main>
